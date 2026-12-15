@@ -74,3 +74,4 @@ Yes, provided the drive is connected over USB 3.0 or better and the preload buff
 Spitfire Audio, Symphonic Strings and the Spitfire Audio logo are trademarks of Spitfire Audio Holdings Ltd. Windows is a trademark of Microsoft Corporation. This page describes the Windows 10/11 desktop build; sample content and licensing remain governed by Spitfire Audio's own terms.
 
 <!-- m:5ef5e1f328 -->
+
